@@ -12,7 +12,7 @@
   <img src="./atelier/languages.dd21002a.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.7b251e30.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.64091c1d.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/wfspr/ip-illustration&#95;custom"><img src="./atelier/repo-1.2e3fa2c1.svg" width="49%" alt="ip-illustration&#95;custom"/></a>
@@ -21,6 +21,6 @@
   <a href="https://github.com/wfspr/freellm&#95;custom"><img src="./atelier/repo-4.bfa5b0e5.svg" width="49%" alt="freellm&#95;custom"/></a>
 </p>
 
-<p align="center"><img src="./atelier/footer.c693c542.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.35ec7a46.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
